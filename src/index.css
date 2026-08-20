@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap');
+
+:root {
+  --maroon: #7A0016;
+  --maroon-dark: #580010;
+  --gold: #D4AF37;
+  --gold-light: #F4E4BA;
+  --gold-dark: #B59021;
+  --cream: #FFF9F5;
+  --dark-accent: #1A1A1A;
+  --text-primary: #2C2C2C;
+  --text-muted: #6B7280;
+  --shadow-luxury: 0 10px 30px rgba(122, 0, 22, 0.08);
+  --shadow-gold: 0 12px 25px rgba(212, 175, 55, 0.25);
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--text-primary);
+  font-family: 'Outfit', sans-serif;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Custom Luxury Utility Classes */
+.text-maroon {
+  color: var(--maroon) !important;
+}
+
+.text-gold {
+  color: var(--gold) !important;
+}
+
+.bg-maroon {
+  background-color: var(--maroon) !important;
+}
+
+.bg-cream {
+  background-color: var(--cream) !important;
+}
+
+/* Luxury Buttons */
+.btn-gold {
+  background: linear-gradient(135deg, #D4AF37 0%, #B59021 100%);
+  color: #ffffff !important;
+  border: none;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  padding: 10px 24px;
+  border-radius: 8px;
+}
+
+.btn-gold:hover {
+  background: linear-gradient(135deg, #E5BE48 0%, #C49F30 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.45);
+}
+
+.btn-maroon {
+  background: linear-gradient(135deg, #7A0016 0%, #580010 100%);
+  color: #ffffff !important;
+  border: none;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 15px rgba(122, 0, 22, 0.3);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  padding: 10px 24px;
+  border-radius: 8px;
+}
+
+.btn-maroon:hover {
+  background: linear-gradient(135deg, #8E001B 0%, #680014 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(122, 0, 22, 0.45);
+}
+
+.btn-outline-maroon {
+  border: 1.5px solid var(--maroon);
+  color: var(--maroon) !important;
+  background: transparent;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+}
+
+.btn-outline-maroon:hover {
+  background: var(--maroon);
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+.btn-outline-gold {
+  border: 1.5px solid var(--gold);
+  color: var(--gold-dark) !important;
+  background: transparent;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  border-radius: 8px;
+}
+
+.btn-outline-gold:hover {
+  background: var(--gold);
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+/* Card Hover Animation */
+.card-hover {
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.35s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.35s ease;
+  border: 1px solid rgba(212, 175, 55, 0.2) !important;
+}
+
+.card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--shadow-gold) !important;
+  border-color: var(--gold) !important;
+}
+
+/* Badge Pulse */
+.badge-pulse {
+  animation: pulse-badge 1.8s infinite;
+}
+
+@keyframes pulse-badge {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF9F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7A0016;
+}
